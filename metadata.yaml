@@ -1,0 +1,19 @@
+name: Influise - Server Conversion
+description: Sends conversion events from a GTM Server container to Influise using clickId or customer identity for proper attribution.
+version: 1
+containerType: SERVER
+author: Influise
+license: Apache-2.0
+categories:
+  - AFFILIATE_MARKETING
+  - ATTRIBUTION
+  - CONVERSIONS
+brand:
+  id: influise
+  displayName: Influise
+keywords:
+  - Influise
+  - Conversion
+  - Attribution
+  - Click ID
+  - Server-side
