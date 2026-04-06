@@ -1,4 +1,10 @@
-name: Influise - Server Conversion
+name: influise-server-conversion
+display_name: Influise - Server Conversion
+homepage: "https://influise.com/"
+documentation: "https://influise.com/docs"
+versions:
+  - sha: 7e4cd432cb1231bf295fcd4aa00f0e95929b4e05
+    changeNotes: Initial release.
 description: Sends conversion events from a GTM Server container to Influise using clickId or customer identity for proper attribution.
 version: 1
 containerType: SERVER
